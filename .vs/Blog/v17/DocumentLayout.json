@@ -1,0 +1,256 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Fanng_practise\\Blog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\registor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\registor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\registor.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\registor.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\create.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\create.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|d:\\fanng_practise\\blog\\blog\\home.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\home.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|d:\\fanng_practise\\blog\\blog\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\create.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\create.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|d:\\fanng_practise\\blog\\blog\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|D:\\Fanng_practise\\Blog\\blog\\content\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D8A14D92-74DE-4964-8DEB-2C45ECEE5D78}|Blog\\Blog.csproj|solutionrelative:blog\\content\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 270,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Registor.aspx",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Registor.aspx",
+              "RelativeDocumentMoniker": "Blog\\Registor.aspx",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Registor.aspx",
+              "RelativeToolTip": "Blog\\Registor.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-29T14:37:40.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Login.aspx",
+              "RelativeDocumentMoniker": "Blog\\Login.aspx",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Login.aspx",
+              "RelativeToolTip": "Blog\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-29T14:46:46.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.aspx.cs",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Home.aspx.cs",
+              "RelativeDocumentMoniker": "Blog\\Home.aspx.cs",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Home.aspx.cs",
+              "RelativeToolTip": "Blog\\Home.aspx.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:57:25.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Home.aspx",
+              "RelativeDocumentMoniker": "Blog\\Home.aspx",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Home.aspx",
+              "RelativeToolTip": "Blog\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-29T14:58:11.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Blog\\Login.aspx.cs",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Login.aspx.cs",
+              "RelativeToolTip": "Blog\\Login.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAD4vyAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:48:52.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Registor.aspx.cs",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Registor.aspx.cs",
+              "RelativeDocumentMoniker": "Blog\\Registor.aspx.cs",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Registor.aspx.cs",
+              "RelativeToolTip": "Blog\\Registor.aspx.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwCMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:39:23.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Home.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Home.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Blog\\Home.aspx.designer.cs",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Home.aspx.designer.cs",
+              "RelativeToolTip": "Blog\\Home.aspx.designer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T07:56:36.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.aspx.cs",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Create.aspx.cs",
+              "RelativeDocumentMoniker": "Blog\\Create.aspx.cs",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Create.aspx.cs",
+              "RelativeToolTip": "Blog\\Create.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T12:14:56.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Web.config",
+              "RelativeDocumentMoniker": "Blog\\Web.config",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Web.config",
+              "RelativeToolTip": "Blog\\Web.config",
+              "ViewState": "AgIAACEAAAAAAAAAAAAqwC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-29T12:12:22.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.aspx",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Create.aspx",
+              "RelativeDocumentMoniker": "Blog\\Create.aspx",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Create.aspx",
+              "RelativeToolTip": "Blog\\Create.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-29T08:33:28.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "Blog\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "Blog\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T04:47:03.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Site.Master",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Site.Master",
+              "RelativeDocumentMoniker": "Blog\\Site.Master",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Site.Master",
+              "RelativeToolTip": "Blog\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-01T14:47:48.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Content\\bootstrap.css",
+              "RelativeDocumentMoniker": "Blog\\Content\\bootstrap.css",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Content\\bootstrap.css",
+              "RelativeToolTip": "Blog\\Content\\bootstrap.css",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-30T09:09:54.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Site.css",
+              "DocumentMoniker": "D:\\Fanng_practise\\Blog\\Blog\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Blog\\Content\\Site.css",
+              "ToolTip": "D:\\Fanng_practise\\Blog\\Blog\\Content\\Site.css",
+              "RelativeToolTip": "Blog\\Content\\Site.css",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-29T08:42:26.171Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
